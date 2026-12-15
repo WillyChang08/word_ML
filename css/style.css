@@ -1,6 +1,19 @@
 * { box-sizing: border-box; }
 
 /* 你的手寫字體 */
+@font-face {
+    font-family: 'Merge';
+    src: url('../fonts/Merge.ttf') format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'annieFm_expand';
+    src: url('../fonts/annieFm_expand.woff2') format('woff2'),
+         url('../fonts/annieFm_expand.ttf') format('truetype');
+    font-display: swap;
+}
+
 :root {
     color-scheme: light;
     font-family: Inter, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
@@ -293,19 +306,3 @@ footer { max-width: 1440px; margin: 24px auto 0; color: #89919c; font-size: 12px
 /* .font-selector {
     display: none !important;
 } */
-
-:root{background:#f6f2e9;color:#163b35}
-body{max-width:1400px;margin:auto}
-.brand{letter-spacing:2px;font-size:13px;border-bottom:1px solid #c9c4b8;padding-bottom:14px}
-.brand b{background:#ae432d;color:white;padding:7px;font:22px serif}
-.brand button{float:right;background:#18463e;color:white;border:none;padding:9px 16px;border-radius:30px;cursor:pointer}
-.original-showcase{margin:16px auto 0;background:#fffdf7;border-top:4px solid #214d43;padding:4vw;flex-wrap:wrap}
-.poem-middle{font-size:clamp(20px,2.7vw,38px);font-weight:400;color:#214d43;flex:1 1 300px}
-.expand{font-size:clamp(36px,7vw,90px)}
-.font-selector{margin:0 auto 25px;padding:10px;background:#fffdf7}
-h1{font-family:serif;color:#18463e}
-.selection-panel,.status-panel{background:transparent;border:none;padding:4px 0}
-.svg-card{background:#fffdf7;border:1px solid #e6dfd1;border-radius:4px;box-shadow:none}
-.svg-card:hover{border-color:#ae432d}
-.page-button.active{background:#18463e;border-color:#18463e}
-@media(max-width:600px){.svg-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.brand{letter-spacing:0;font-size:11px}}
